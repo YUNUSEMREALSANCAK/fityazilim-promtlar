@@ -1,0 +1,33 @@
+[
+  {
+    "no": 84,
+    "tarih": "2026-12-20",
+    "baslik": "Android telefonu Jarvis'e çeviren açık kaynak ajan",
+    "ozet": "Uygulamalarını senin yerine açıyor, yazıyor, dokunuyor. Tek cümlede 5 görev, kamerayla soru ve hata çözme, telefonu izinsiz alanın fotoğrafını Telegram'a gönderen hırsız modu.",
+    "etiketler": [
+      "android",
+      "ajan",
+      "açık kaynak"
+    ],
+    "linkler": [
+      {
+        "ad": "Jarvis (GitHub)",
+        "url": "https://github.com/AbuZar-Ansarii/Jarvis",
+        "not": "APK dosyası Releases bölümünde"
+      }
+    ],
+    "kodlar": [
+      {
+        "baslik": "Videodaki örnek komut (5 görev)",
+        "tur": "prompt",
+        "icerik": "17:00'de Ahmet'i aramamı hatırlat, Ayşe'ye 10 dk geç kalacağımı yaz, 140 TL'ye %25 bahşiş hesapla, listeye yumurta ekle, feneri aç"
+      }
+    ],
+    "notlar": [
+      "Ücretsiz ve açık kaynak (MIT), ama bir yapay zekâ modeli gerekiyor: telefonda yerel Ollama ya da kendi API anahtarın (DeepSeek, OpenAI, Gemini, OpenRouter).",
+      "Android 8 ve üstü. Play Store'da yok; APK GitHub'dan indirilip yükleniyor.",
+      "Telegram'a fotoğraf göndermek için kendi Telegram botunu bağlaman gerekiyor."
+    ],
+    "rehber": true
+  }
+]
