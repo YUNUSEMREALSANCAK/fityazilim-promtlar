@@ -5,6 +5,6 @@ Rahat okumak için: **[fityazilim.com/promtlar](https://fityazilim.com/promtlar/
 
 | Video | Konu | Tarih | Rehber |
 |---|---|---|---|
-| [#84](https://fityazilim.com/promtlar/84/) | Android telefonu Jarvis'e çeviren açık kaynak ajan | 2026-12-20 | [rehber](rehberler/84.md) |
+| [#84](https://fityazilim.com/promtlar/android-jarvis/) | Android telefonu Jarvis'e çeviren açık kaynak ajan | 2026-12-20 | [rehber](rehberler/84.md) |
 
 Bu depo sitenin içerik kaynağıdır: `reels.json` (liste), `rehberler/` (yazılar), `kapak/` (görseller).

@@ -1,6 +1,7 @@
 [
   {
     "no": 84,
+    "adres": "android-jarvis",
     "tarih": "2026-12-20",
     "baslik": "Android telefonu Jarvis'e çeviren açık kaynak ajan",
     "ozet": "Uygulamalarını senin yerine açıyor, yazıyor, dokunuyor. Tek cümlede 5 görev, kamerayla soru ve hata çözme, telefonu izinsiz alanın fotoğrafını Telegram'a gönderen hırsız modu.",
