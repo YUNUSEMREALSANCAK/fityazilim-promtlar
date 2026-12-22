@@ -1,5 +1,48 @@
 [
   {
+    "no": 87,
+    "adres": "claude-3d-baski-tasarimi",
+    "tarih": "2026-12-22",
+    "baslik": "Claude Opus 5.6 ile 3D program bilmeden baskı tasarla",
+    "ozet": "İstediğin parçayı yazıyla anlat, modeli ekranda dene, dosyasını indirip 3D yazıcıda bas.",
+    "etiketler": [
+      "claude",
+      "opus 5.6",
+      "3d baskı",
+      "3d yazıcı"
+    ],
+    "linkler": [
+      {
+        "ad": "Claude",
+        "url": "https://claude.ai",
+        "not": "3D Builds: Pro, Max ve Ultra planlarda (beta)"
+      },
+      {
+        "ad": "3D Builds yardım sayfası",
+        "url": "https://support.claude.com/en/articles/19151300",
+        "not": "Anthropic'in kendi sayfası, İngilizce"
+      },
+      {
+        "ad": "Videodaki utangaç ahtapot (X)",
+        "url": "https://x.com/dfeinition/status/2135100077215461639",
+        "not": "Bu projeyi biz yapmadık"
+      }
+    ],
+    "kodlar": [
+      {
+        "baslik": "Kendi parçan için hazır prompt",
+        "tur": "prompt",
+        "icerik": "3D Builds kullanarak bana 3D yazıcıda basılacak bir [kablo tutucu] tasarla.\nNe işe yarayacak: [masanın kenarına takılsın, 3 şarj kablosunu tutsun].\nÖlçüler: [masanın kalınlığı 25 mm, kablolar 4 mm].\nYazıcım: [marka ve model]. Malzeme: [PLA].\nMümkünse destek gerektirmesin. Eksik bilgi varsa tasarlamadan önce bana sor."
+      },
+      {
+        "baslik": "Motorsuz utangaç ahtapot",
+        "tur": "prompt",
+        "icerik": "3D Builds kullanarak bana utangaç bir ahtapot oyuncağı tasarla.\nAhtapot bir deniz kabuğunun altında otursun. Öndeki kolu itince kabuk kapansın, çekince açılsın.\nMotor ve elektronik kullanma, hareket yalnız basılan parçalarla çalışsın.\nEn fazla 10 cm olsun. Yazıcım: [marka ve model]. Malzeme: PLA.\nHareketi ekranda deneyebileyim, montaj adımlarını da yaz."
+      }
+    ],
+    "rehber": true
+  },
+  {
     "no": 84,
     "adres": "android-jarvis",
     "tarih": "2026-12-20",

@@ -5,6 +5,7 @@ Rahat okumak için: **[fityazilim.com/promtlar](https://fityazilim.com/promtlar/
 
 | Video | Konu | Tarih | Rehber |
 |---|---|---|---|
+| [#87](https://fityazilim.com/promtlar/claude-3d-baski-tasarimi/) | Claude Opus 5.6 ile 3D program bilmeden baskı tasarla | 2026-12-22 | [rehber](rehberler/87.md) |
 | [#84](https://fityazilim.com/promtlar/android-jarvis/) | Android telefonu Jarvis'e çeviren açık kaynak ajan | 2026-12-20 | [rehber](rehberler/84.md) |
 
 Bu depo sitenin içerik kaynağıdır: `reels.json` (liste), `rehberler/` (yazılar), `kapak/` (görseller).
