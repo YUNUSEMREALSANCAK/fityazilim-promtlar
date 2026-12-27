@@ -1,5 +1,222 @@
 [
   {
+    "no": 93,
+    "adres": "claude-yaris-oyunu-10-terim",
+    "tarih": "2026-12-27",
+    "baslik": "10 terimle yarış oyunu: Blender'dan yağmura hazır promptlar",
+    "ozet": "Kutu arabayla başla, arabayı Blender'da yaptır, sonra terimleri sırayla ekle. Her terimin promptu ayrı, kopyalaman yeterli.",
+    "etiketler": [
+      "claude",
+      "opus 5.6",
+      "oyun geliştirme",
+      "blender",
+      "three.js",
+      "3d",
+      "yarış"
+    ],
+    "linkler": [
+      {
+        "ad": "Claude",
+        "url": "https://claude.ai",
+        "not": "Ücretsiz planda da denenir; videoda Opus 5.6 kullanıldı (ücretli plan)"
+      },
+      {
+        "ad": "Three.js",
+        "url": "https://threejs.org",
+        "not": "Oyunun çizildiği ücretsiz 3D kütüphanesi, örnekleri İngilizce"
+      },
+      {
+        "ad": "Blender",
+        "url": "https://www.blender.org",
+        "not": "Ücretsiz 3D programı; kurman gerekmiyor, modeli kendin açmak istersen"
+      }
+    ],
+    "kodlar": [
+      {
+        "baslik": "Başlangıç: oyunun ilk hâli",
+        "tur": "prompt",
+        "icerik": "Three.js ile tarayıcıda oynanan bir yarış oyunu yap, tek bir HTML dosyası olsun. Ormanın içinden geçen virajlı bir pistte tekerlekleri açıkta yarış arabaları yarışsın, hava açık olsun. Kamera arabamı arkadan takip etsin. Beşinci sırada başlayayım, önümde dört rakip olsun; geçtikçe sıram P5'ten P1'e insin. Ekranda sıram ve hızım (km/sa) yazsın. Bilgisayarda ok tuşlarıyla, telefonda ekrandaki düğmelerle oynansın. Arabaları ve ağaçları şimdilik düz renkli kutulardan yap, gerçek takım adı ve logo kullanma. Sana sırayla 10 grafik terimi vereceğim. Köşeye bir Grafik menüsü koy, eklediğimiz her terimin kendi aç/kapat düğmesi olsun. Saniyedeki kare sayısını da (FPS) göster."
+      },
+      {
+        "baslik": "1. Blender: kutular arabaya dönüşsün",
+        "tur": "prompt",
+        "icerik": "Kutu arabayı gerçek bir 3D modelle değiştir. Blender'ın Python paketini (bpy) kendi çalışma alanına kur ve tekerlekleri açıkta bir yarış arabası modelle: ince burun, ön ve arka kanat, kokpit ve sürücü kaskı, yan hava girişleri, süspansiyon kolları. Dört tekerlek ayrı parça olsun ki dönebilsin. Tasarım özgün olsun, gerçek bir takımın arabasına benzemesin. Önce bana modelin görüntüsünü göster ve onayımı bekle. Onaylayınca GLB olarak dışa aktar ve oyunun içine göm, oyun yine tek HTML dosyası kalsın. Rakipler aynı modelin farklı renkleri olsun. Blender'ı kuramazsan bunu söyle ve arabayı Three.js ile aynı ayrıntıda kur. Grafik menüsüne aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "2. PBR: boya, karbon fiber ve lastik",
+        "tur": "prompt",
+        "icerik": "PBR ekle. Gövde boyası üstünde cila varmış gibi parlasın, kanatlar ve taban karbon fiber dokulu olsun, lastikler mat siyah, jantlar metal görünsün. Gökyüzü gövdede hafifçe yansısın, araba dönünce parlama kaysın. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "3. Normal map: pürüzlü yol",
+        "tur": "prompt",
+        "icerik": "Normal map ekle. Asfalt düz gri olmasın: küçük taşlar, yamalar ve ince çatlaklar yandan gelen ışıkta belli olsun. Virajlarda koyu lastik izleri, kenarlarda kırmızı beyaz bordür olsun. Yol uzakta karıncalanmasın. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "4. Instancing: 23 bin ağaç",
+        "tur": "prompt",
+        "icerik": "Instancing ekle. Kutu ağaçları kaldır, pistin çevresine bilgisayarda toplam 23.000, telefonda 5.000 ağaç koy. Birkaç farklı çam ve yapraklı ağaç üret, boyları, renkleri ve yönleri farklı olsun. Ağaçlar yola taşmasın, uzaktakiler daha sade çizilsin. Kaç ağaç çizildiğini menüde yaz. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "5. Volumetric clouds: hacimli bulutlar",
+        "tur": "prompt",
+        "icerik": "Volumetric clouds ekle. Düz mavi gökyüzü yerine hacmi olan beyaz bulutlar koy: güneş alan yanı parlak, altı gri olsun, yavaşça kaysınlar. Uzaktakiler ufukta hafifçe silinsin. Bulutları düşük çözünürlükte hesaplayıp büyüt ki oyun yavaşlamasın. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "6. Shadow map: araba yere bassın",
+        "tur": "prompt",
+        "icerik": "Shadow map ekle. Güneş yandan gelsin; arabaların, ağaçların ve bariyerlerin gölgesi yola düşsün. Arabanın gölgesi tekerleklerin tam altından başlasın, araba havada duruyor gibi görünmesin. Yakın gölge net, uzaktaki yumuşak olsun, hareket ederken titremesin. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "7. Global illumination: seken ışık",
+        "tur": "prompt",
+        "icerik": "Global illumination ekle. Işık yüzeylerden sekip çevresini aydınlatsın: gölgede kalan yerler simsiyah değil, gökyüzünden hafif mavi olsun; çimen arabanın altına biraz yeşil, bordür biraz kırmızı yansıtsın. Tam hesap yerine oyunda hızlı çalışan yaklaşık bir yöntem kullan. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "Ara adım: yağmur",
+        "tur": "prompt",
+        "icerik": "Şimdi havayı değiştir. Gökyüzü gri ve kapalı olsun, uzaklar sisle silinsin, güneş gölgeleri kaybolsun, yol koyulaşıp ıslansın. Arabaların arkasında kırmızı yağmur lambası yanıp sönsün. Grafik menüsüne Güneşli / Yağmurlu seçeneği koy. Henüz yansıma ve su püskürmesi ekleme, onları sırayla isteyeceğim."
+      },
+      {
+        "baslik": "8. Screen space reflections: ayna gibi yol",
+        "tur": "prompt",
+        "icerik": "Screen space reflections ekle. Islak yol arabaları, ağaçları ve kırmızı arka lambaları yansıtsın. Su birikintilerinde yansıma net, kalan yerde uzayıp dağınık olsun. Ekranın kenarında birden kesilmesin. Yansımayı yarım çözünürlükte hesapla, yalnız yağmurlu havada çalışsın. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "9. Particle system: lastikten kalkan su",
+        "tur": "prompt",
+        "icerik": "Particle system ekle. Tekerleklerin arkasından hıza göre artan su püskürsün. Öndeki arabanın kaldırdığı su bulutuna girince yolu görmek zorlaşsın, arabayı geçince önüm açılsın. Havada yağmur çizgileri, ekranda birkaç küçük damla olsun. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "10. Bloom: ışıkların parlaması",
+        "tur": "prompt",
+        "icerik": "Bloom ekle. Arka lambalar, pist kenarındaki ışıklar ve bunların ıslak yoldaki yansımaları çevresine yumuşakça parlasın. Yalnız gerçekten parlak yerler taşsın, gökyüzü ve beyaz çizgiler patlamasın. Son olarak menüye bütün terimleri tek dokunuşla açıp kapatan bir Önce / Sonra düğmesi koy."
+      },
+      {
+        "baslik": "Hepsi tek promptta",
+        "tur": "prompt",
+        "icerik": "Three.js ile tarayıcıda çalışan, arkadan kameralı bir yarış oyunu yap. Grafikleri şu sırayla ekle, her adımda ekran görüntüsünü kontrol et: 1) Blender: arabayı kutulardan değil, gerçek bir 3D modelden kur. 2) PBR: boya, karbon fiber ve lastik dokuları. 3) Normal map: pürüzlü asfalt. 4) Instancing: 23 bin ağaç. 5) Volumetric clouds: hacimli bulutlar. 6) Shadow map: araba yere bassın. 7) Global illumination: ışık yüzeylerden yansısın. Sonra yağmur ekle: 8) Screen space reflections: yol ayna gibi parlasın. 9) Particle system: lastiklerden kalkan su. 10) Bloom: ışıkların parlaması."
+      },
+      {
+        "baslik": "Oyun yavaşsa",
+        "tur": "prompt",
+        "icerik": "Oyun yavaş çalışıyor, şu an [25] FPS alıyorum, cihazım [telefon / bilgisayar]. Görüntüyü olabildiğince koruyarak hızlandır: kameranın görmediği ağaçları çizme, uzaktaki arabaları sadeleştir, bulut, gölge ve yansıma çözünürlüğünü düşür, ekranın çizim çözünürlüğünü sınırla. Grafik menüsüne Düşük, Orta ve Yüksek seçenekleri koy. En çok hangi özelliğin yavaşlattığını da bana söyle."
+      },
+      {
+        "baslik": "Kendi oyununa uygula",
+        "tur": "prompt",
+        "icerik": "Three.js ile yapılmış oyunumun kodunu ekledim. Oyun [şehirde geçen bir koşu oyunu], hava [yağmurlu]. Görüntüyü gerçekçi yapmak istiyorum ama oynanış aynı kalsın. Blender ile modelleme, PBR, normal map, instancing, volumetric clouds, shadow map, global illumination, screen space reflections, particle system ve bloom içinden bu oyuna uyanları seç, uymayanları neden elediğini yaz. Sonra seçtiklerini tek tek ekle ve her birinden sonra bana göster."
+      }
+    ],
+    "rehber": true
+  },
+  {
+    "no": 92,
+    "adres": "claude-savas-jeti-oyunu-11-terim",
+    "tarih": "2026-12-27",
+    "baslik": "11 terimle savaş jeti oyunu: hazır promptlar",
+    "ozet": "Önce başlangıç promptuyla jeti uçur, sonra 11 terimi sırayla yapıştır. Her terimin promptu ayrı, kopyalaman yeterli.",
+    "etiketler": [
+      "claude",
+      "opus 5.6",
+      "oyun geliştirme",
+      "three.js",
+      "3d",
+      "savaş jeti",
+      "kaan"
+    ],
+    "linkler": [
+      {
+        "ad": "Claude",
+        "url": "https://claude.ai",
+        "not": "Ücretsiz planda da denenir; videoda Opus 5.6 kullanıldı (ücretli plan)"
+      },
+      {
+        "ad": "Three.js",
+        "url": "https://threejs.org",
+        "not": "Oyunun çizildiği ücretsiz 3D kütüphanesi, örnekleri İngilizce"
+      }
+    ],
+    "kodlar": [
+      {
+        "baslik": "Başlangıç: oyunun ilk hâli",
+        "tur": "prompt",
+        "icerik": "Three.js ile tarayıcıda oynanan bir savaş jeti oyunu yap, tek bir HTML dosyası olsun. Vakit gün batımı. Jet sırayla dar bir kanyondan, ormanın üstünden, bir şehirden ve denizin üstünden geçsin, en sonda bulutların içine girsin, sonra başa dönsün. Kamera jeti arkadan takip etsin. Bilgisayarda ok tuşlarıyla uçulsun, boşluk tuşu füze atsın; telefonda ekrandaki düğmeler kullanılsın. Rota boyunca vurabileceğim insansız hedefler olsun. Jeti, binaları ve ağaçları kodla kendin üret, dışarıdan model ya da resim indirme. Grafikleri şimdilik sade bırak; sana sırayla 11 grafik terimi vereceğim. Köşeye bir Grafik menüsü koy, eklediğimiz her terimin kendi aç/kapat düğmesi olsun. Saniyedeki kare sayısını da (FPS) göster."
+      },
+      {
+        "baslik": "1. PBR materials: gerçek metal ve boya",
+        "tur": "prompt",
+        "icerik": "PBR materials ekle. Jetin gövdesi mat gri boya, motor çıkışı ısıdan rengi dönmüş metal, kokpit camı koyu ve parlak olsun. Panel çizgileri ve küçük çizikler belli olsun. Gün batımı gökyüzü gövdede hafifçe yansısın, jet dönünce parlama da kaysın. Oynanışa dokunma, Grafik menüsüne aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "2. Ridged fractal terrain: sarp kanyon",
+        "tur": "prompt",
+        "icerik": "Ridged fractal terrain ekle. Yuvarlak tepeleri sivri sırtlı, sarp kanyon duvarlarına çevir. Kayalarda yatay katmanlar ve düşmüş taşlar görünsün, dik yerler çıplak kaya, düz yerler toprak olsun. Jetin geçeceği yol açık kalsın, duvarlar iki yandan yükselsin. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "3. Procedural foliage: koca bir orman",
+        "tur": "prompt",
+        "icerik": "Procedural foliage ekle. Kanyondan sonra binlerce ağaçlık bir orman başlasın. Ağaçlar kurala göre dağılsın: dik kayada ve suda ağaç olmasın, sık ve seyrek yerler oluşsun, boyları ve renkleri farklı olsun. Aynı ağacı tek seferde çiz (instancing) ki oyun yavaşlamasın. Jet alçaktan geçince ağaçların tepesi sallansın. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "4. Particle simulation: ateş ve duman",
+        "tur": "prompt",
+        "icerik": "Particle simulation ekle. Hedef vurulunca önce parlak bir ateş topu, sonra yükselip dağılan koyu duman ve düşen kıvılcımlar çıksın. Füzenin arkasında ince bir duman izi kalsın. Duman rüzgârla sürüklensin, yavaş yavaş kaybolsun, küp gibi görünmesin. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "5. Procedural city: camların arkasında odalar",
+        "tur": "prompt",
+        "icerik": "Procedural city ekle. Ormandan sonra kodla üretilmiş bir şehir gelsin: farklı boyda binalar, sokaklar, bir köprü. Pencereler düz boya olmasın; interior mapping kullan, camın arkasında derinliği olan odalar görünsün, bazılarının ışığı yansın. Jet binaların arasından geçebilsin. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "6. Screen-space reflections: suda ayna",
+        "tur": "prompt",
+        "icerik": "Screen-space reflections ekle. Köprünün altındaki su; binaları, köprüyü, gün batımını ve geçen jeti yansıtsın. Yansıma yakında net, uzakta biraz dağınık olsun, ekranın kenarında birden kesilmesin, yumuşakça kaybolsun. Yansımayı yarım çözünürlükte hesapla. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "7. Ocean wave spectrum: gerçek dalgalar",
+        "tur": "prompt",
+        "icerik": "Ocean wave spectrum ekle. Deniz tek bir dalgayla sallanmasın: farklı boyda, farklı yönde çok sayıda dalgayı topla. Büyük dalgaların üstünde küçük kırışıklıklar olsun, tepelerde beyaz köpük çıksın, güneş suyun üstünde uzun bir yol yapsın. Jet alçaktan uçunca altındaki su dağılsın. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "8. Ray-marched vapor: buhar konisi",
+        "tur": "prompt",
+        "icerik": "Ray-marched vapor ekle. Jet hızlanınca çevresinde kısa süreliğine koni şeklinde beyaz bir buhar oluşsun, sert dönüşlerde kanat uçlarından ince buhar çizgileri çıksın. Koni düz bir şekil gibi durmasın, kenarları yumuşak ve içi yer yer seyrek olsun. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "9. Volumetric clouds: içinden uçulan fırtına",
+        "tur": "prompt",
+        "icerik": "Volumetric clouds ekle. Rotanın sonunda koyu fırtına bulutları olsun. Bulutlar resim değil hacimli olsun: güneş alan yanı turuncu, altı koyu gri. Jet içine girince görüş azalsın, çıkınca açılsın. Arada bulutun içinden şimşek çaksın. Bulutları düşük çözünürlükte hesaplayıp büyüt ki oyun yavaşlamasın. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "10. God rays: bulutların arasından ışık",
+        "tur": "prompt",
+        "icerik": "God rays ekle. Güneş bulutların ve kanyon duvarlarının arasından huzme huzme süzülsün. Güneşin önünden bir şey geçince huzmeler kesilsin. Ekranı beyazlatmasın, uzaklaştıkça sönsün. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "11. Anamorphic lens: film görünümü",
+        "tur": "prompt",
+        "icerik": "Anamorphic lens ekle. Parlak ışıklardan yatay, ince ışık çizgileri çıksın, arka plandaki ışıklar oval görünsün. Ekranın üstüne ve altına sinema bandı koy, köşeleri hafif karart. Son olarak menüye bütün terimleri tek dokunuşla açıp kapatan bir Önce / Sonra düğmesi koy."
+      },
+      {
+        "baslik": "Hepsi tek promptta",
+        "tur": "prompt",
+        "icerik": "Three.js ile tarayıcıda çalışan, arkadan kameralı bir savaş jeti oyunu yap. Rota kanyon, orman, şehir, deniz ve bulutlar olsun, vakit gün batımı. Grafikleri şu sırayla ekle, her adımda ekran görüntüsünü kontrol et: 1) PBR materials: jette gerçek metal ve boya. 2) Ridged fractal terrain: sarp kanyon kayaları. 3) Procedural foliage: koca bir orman. 4) Particle simulation: ateş ve duman. 5) Procedural city: camların arkasında odalar. 6) Screen-space reflections: suda ayna yansıması. 7) Ocean wave spectrum: gerçekçi dalgalar. 8) Ray-marched vapor: jetin etrafında buhar konisi. 9) Volumetric clouds: içinden uçulan fırtına bulutları. 10) God rays: bulutların arasından güneş ışınları. 11) Anamorphic lens: film kamerasının ışık çizgileri."
+      },
+      {
+        "baslik": "Oyun yavaşsa",
+        "tur": "prompt",
+        "icerik": "Oyun yavaş çalışıyor, şu an [25] FPS alıyorum, cihazım [telefon / bilgisayar]. Görüntüyü olabildiğince koruyarak hızlandır: bulut ve yansımayı daha düşük çözünürlükte hesapla, uzaktaki binaları ve ağaçları sadeleştir, jetin arkasında kalan yerleri çizme. Grafik menüsüne Düşük, Orta ve Yüksek seçenekleri koy. En çok hangi özelliğin yavaşlattığını da bana söyle."
+      },
+      {
+        "baslik": "Kendi oyununa uygula",
+        "tur": "prompt",
+        "icerik": "Three.js ile yapılmış oyunumun kodunu ekledim. Oyun [denizde geçen bir gemi oyunu], vakit [öğle]. Görüntüyü gerçekçi yapmak istiyorum ama oynanış aynı kalsın. PBR materials, ridged fractal terrain, procedural foliage, particle simulation, procedural city, screen-space reflections, ocean wave spectrum, ray-marched vapor, volumetric clouds, god rays ve anamorphic lens içinden bu oyuna uyanları seç, uymayanları neden elediğini yaz. Sonra seçtiklerini tek tek ekle ve her birinden sonra bana göster."
+      }
+    ],
+    "rehber": true
+  },
+  {
     "no": 91,
     "adres": "claude-gercekci-oyun-12-terim",
     "tarih": "2026-12-27",
