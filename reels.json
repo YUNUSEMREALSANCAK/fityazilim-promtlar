@@ -1,5 +1,115 @@
 [
   {
+    "no": 91,
+    "adres": "claude-gercekci-oyun-12-terim",
+    "tarih": "2026-12-27",
+    "baslik": "12 terimle gerçekçi oyun grafiği: hazır promptlar",
+    "ozet": "Önce başlangıç promptunu gönder, sonra 12 terimi sırayla yapıştır. Her terimin promptu ayrı, kopyalaman yeterli.",
+    "etiketler": [
+      "claude",
+      "opus 5.6",
+      "oyun geliştirme",
+      "three.js",
+      "3d",
+      "grafik"
+    ],
+    "linkler": [
+      {
+        "ad": "Claude",
+        "url": "https://claude.ai",
+        "not": "Ücretsiz planda da denenir; videoda Opus 5.6 kullanıldı (ücretli plan)"
+      },
+      {
+        "ad": "Three.js",
+        "url": "https://threejs.org",
+        "not": "Oyunun çizildiği ücretsiz 3D kütüphanesi, örnekleri İngilizce"
+      }
+    ],
+    "kodlar": [
+      {
+        "baslik": "Başlangıç: oyunun ilk hâli",
+        "tur": "prompt",
+        "icerik": "Three.js ile tarayıcıda oynanan bir kar rallisi oyunu yap, tek bir HTML dosyası olsun. Akşam vakti, çam ormanının içinden geçen karlı bir yol olsun, yolun kenarında donmuş bir göl görünsün. Kamera arabamı arkadan takip etsin, önümde üç rakip olsun. Bilgisayarda ok tuşlarıyla, telefonda ekrandaki düğmelerle oynansın. Arabaları, ağaçları ve dokuları kodla kendin üret, dışarıdan model ya da resim indirme. Grafikleri şimdilik sade bırak; sana sırayla 12 grafik terimi vereceğim. Köşeye bir Grafik menüsü koy, eklediğimiz her terimin kendi aç/kapat düğmesi olsun. Saniyedeki kare sayısını da (FPS) göster."
+      },
+      {
+        "baslik": "1. Procedural noise: kar dokusu",
+        "tur": "prompt",
+        "icerik": "Procedural noise ekle. Dümdüz beyaz zemini gerçek kara çevir: büyük tümsekler, rüzgârın bıraktığı dalgalar ve ince kar taneleri için farklı boyutlarda gürültü katmanları kullan. Yolun kenarlarında kar daha yüksek olsun, dokunun tekrar ettiği belli olmasın. Oynanışa dokunma, Grafik menüsüne aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "2. Normal map: lastik izleri",
+        "tur": "prompt",
+        "icerik": "Normal map ekle. Lastik izleri karın içine basılmış gibi görünsün: ortası çukur, kenarları hafif kabarık olsun, yandan gelen ışıkta belli olsun. Arabalar geçtikçe arkalarında yeni iz kalsın. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "3. Roughness map: buz parlasın, lastik mat kalsın",
+        "tur": "prompt",
+        "icerik": "Roughness map ekle. Her yüzey aynı parlamasın: yoldaki buz ve arabanın camı parlak; kar, lastik ve siyah plastik mat olsun. Buzun üstündeki parlama kamera hareket ettikçe kaysın. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "4. Ambient occlusion: ağaç dibindeki gölge",
+        "tur": "prompt",
+        "icerik": "Ambient occlusion ekle. Işığın az girdiği yerler koyulaşsın: ağaçların dibi, arabanın altı ve tekerlek yuvaları. Geçiş yumuşak olsun, cisimlerin çevresinde kirli siyah çizgi oluşmasın. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "5. HDRI sky: akşam ışığı",
+        "tur": "prompt",
+        "icerik": "HDRI sky ekle. Akşam gökyüzünü kodla üret: ufukta turuncu, yukarıda mor olsun. Sahnenin ışığı bu gökyüzünden gelsin: güneş gören kar turuncuya, gölgedeki kar maviye dönsün. Gökyüzü arabanın camında ve kaportasında yansısın. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "6. Soft shadows: ormanın gölgesi",
+        "tur": "prompt",
+        "icerik": "Soft shadows ekle. Güneş alçakta dursun, ormanın uzun gölgeleri yolun üstüne düşsün. Gölge ağacın dibinde keskin, uzaklaştıkça yumuşak olsun. Araba gölgeden geçerken kararsın. Hareket ederken gölgeler titremesin. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "7. Planar reflection: ayna gibi göl",
+        "tur": "prompt",
+        "icerik": "Planar reflection ekle. Donmuş göl; dağları, ağaçları ve geçen arabaları ayna gibi yansıtsın. Yansıma yakında net, uzakta biraz bulanık olsun. Buzun üstünde ince çatlaklar ve yer yer kar kalsın. Yansımayı yarım çözünürlükte hesapla ki oyun yavaşlamasın. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "8. Subsurface scattering: karın içinden geçen ışık",
+        "tur": "prompt",
+        "icerik": "Subsurface scattering ekle. Kar, boyalı beton gibi durmasın: güneş arkadan vurunca tümseklerin kenarı içten hafifçe aydınlansın, gölge tarafı yumuşak bir maviye dönsün. Hızlı çalışan yaklaşık bir hesap kullan ve etkiyi abartma. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "9. Particles: savrulan kar",
+        "tur": "prompt",
+        "icerik": "Particles ekle. Her tekerleğin arkasından kar savrulsun; miktarı hıza bağlı olsun, virajda ve kayarken artsın. Önümdeki arabaların kaldırdığı kar bana doğru gelsin ama yolu tamamen kapatmasın. Havada birkaç kar tanesi uçuşsun. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "10. Volumetric light: far huzmesi",
+        "tur": "prompt",
+        "icerik": "Volumetric light ekle. Farların ışığı havadaki kar tozunun içinde huzme olarak görünsün, uzaklaştıkça sönsün. Ağaçların arasından süzülen güneş ışığı da hafifçe belli olsun. Ekranı beyazlatmasın. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "11. Motion blur: hız hissi",
+        "tur": "prompt",
+        "icerik": "Motion blur ekle. Hızlandıkça yol ve ekranın kenarları akıp gitsin, benim arabam net kalsın. Araba dururken hiç bulanıklık olmasın. Yüksek hızda kameranın görüş açısını da biraz genişlet. Önceki özellikleri bozma, aç/kapat düğmesini ekle."
+      },
+      {
+        "baslik": "12. Color grading: film renkleri",
+        "tur": "prompt",
+        "icerik": "Color grading ekle. Sahneye film renkleri ver: gölgeler maviye, parlak yerler turuncuya yaklaşsın. Kontrastı hafif artır, ekranın köşelerini biraz karart. Kar gri görünmesin, gökyüzü bembeyaz patlamasın. Son olarak menüye bütün terimleri tek dokunuşla açıp kapatan bir Önce / Sonra düğmesi koy."
+      },
+      {
+        "baslik": "Hepsi tek promptta",
+        "tur": "prompt",
+        "icerik": "Three.js ile tarayıcıda çalışan, arkadan kameralı bir kar rallisi oyunu yap. Akşam vakti, çam ormanı ve donmuş göl olsun. Grafikleri şu sırayla ekle, her adımda ekran görüntüsünü kontrol et: 1) Procedural noise: kar dokusu. 2) Normal map: karda lastik izleri. 3) Roughness map: buz parlasın, lastik mat kalsın. 4) Ambient occlusion: ağaç diplerinde gölge. 5) HDRI sky: akşam gökyüzünün ışığı. 6) Soft shadows: ormanın yola düşen gölgesi. 7) Planar reflection: gölde ayna yansıması. 8) Subsurface scattering: karın içinden geçen ışık. 9) Particles: tekerleklerden savrulan kar. 10) Volumetric light: farların ışık huzmesi. 11) Motion blur: hız hissi. 12) Color grading: sinematik renkler."
+      },
+      {
+        "baslik": "Oyun yavaşsa",
+        "tur": "prompt",
+        "icerik": "Oyun yavaş çalışıyor, şu an [25] FPS alıyorum, cihazım [telefon / bilgisayar]. Görüntüyü olabildiğince koruyarak hızlandır: aynı ağaçları tek seferde çiz (instancing), gölge ve yansıma çözünürlüğünü düşür, ekranın çizim çözünürlüğünü sınırla. Grafik menüsüne Düşük, Orta ve Yüksek seçenekleri koy. En çok hangi özelliğin yavaşlattığını da bana söyle."
+      },
+      {
+        "baslik": "Kendi oyununa uygula",
+        "tur": "prompt",
+        "icerik": "Three.js ile yapılmış oyunumun kodunu ekledim. Oyun [ormanda geçen bir macera oyunu], vakit [sabah]. Görüntüyü gerçekçi yapmak istiyorum ama oynanış aynı kalsın. Procedural noise, normal map, roughness map, ambient occlusion, HDRI sky, soft shadows, planar reflection, subsurface scattering, particles, volumetric light, motion blur ve color grading içinden bu oyuna uyanları seç, uymayanları neden elediğini yaz. Sonra seçtiklerini tek tek ekle ve her birinden sonra bana göster."
+      }
+    ],
+    "rehber": true
+  },
+  {
     "no": 87,
     "adres": "claude-3d-baski-tasarimi",
     "tarih": "2026-12-22",
